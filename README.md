@@ -1,11 +1,11 @@
 # Hi, I am Abdulazeez Yakubu
 
 **Robotics Software & Verification/Validation (V&V) Engineer** based in **Turin, Italy**
-5+ years of production Autonomous Mobile Robot (AMR) experience at **ALBA Robot**, specializing in **C++17, ROS2, Nav2, ONNX Runtime, Gazebo, Docker, and Automated CI/CD V&V**.
+5+ years of production Autonomous Mobile Robot (AMR) experience at **ALBA Robot**, specializing in **C++, ROS2, Nav2, ONNX Runtime, Gazebo, Docker, and Automated CI/CD V&V**.
 
 ### Core Tech Stack
 - **Robotics & Autonomy:** ROS 2 (Humble / Jazzy) | Nav2 (Costmap2D & Behavior Trees) | SLAM | TF2 | Gazebo | RViz2
-- **Languages & AI Inference:** C++17 | Python | ONNX Runtime | OpenCV | YOLOv8 | Ubuntu Linux
+- **Languages & AI Inference:** C++ | Python | ONNX Runtime | OpenCV | YOLOv8 | Ubuntu Linux
 - **V&V, DevOps & Edge Hardware:** gtest | launch_testing | Docker (x86_64 & Jetson ARM64) | GitHub Actions CI/CD | NVIDIA Jetson Orin | 2D LiDAR | RGB-D
 
 ### Featured Robotics Repositories

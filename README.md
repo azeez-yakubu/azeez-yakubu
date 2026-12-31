@@ -9,7 +9,7 @@
 - **V&V, DevOps & Edge Hardware:** gtest | launch_testing | Docker (x86_64 & Jetson ARM64) | GitHub Actions CI/CD | NVIDIA Jetson Orin | 2D LiDAR | RGB-D
 
 ### Featured Robotics Repositories
-1. **[ros2-semantic-nav-vv](https://github.com/azeez-yakubu/ros2-semantic-nav-vv)** — C++17 ROS 2 AI Semantic Navigation stack (ONNX Runtime + custom Nav2 SemanticCostmapLayer) with multi-stage Docker and GitHub Actions V&V regression testing.
+1. **[ros2-semantic-nav-vv](https://github.com/azeez-yakubu/ros2-semantic-nav-vv)** — C++ ROS 2 AI Semantic Navigation stack (ONNX Runtime + custom Nav2 SemanticCostmapLayer) with multi-stage Docker and GitHub Actions V&V regression testing.
 2. **[ros2_citylab_project](https://github.com/azeez-yakubu/ros2_citylab_project)** — Modular C++ ROS 2 Sense-Think-Act autonomous patrol & obstacle avoidance stack deployed onto physical FastBot hardware in Barcelona.
 
 3. **[ROS2-Autonomy-Testbench](https://github.com/azeez-yakubu/ROS2-Autonomy-Testbench)** — Simulation-only ROS 2 autonomy verification testbench for benchmarking navigation edge cases in Gazebo.
